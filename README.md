@@ -2,7 +2,7 @@
 
 Public "link in bio" landing page for **Steven A. Rodríguez** — [hi.stvnr.co](https://hi.stvnr.co).
 
-Built with [LittleLink](https://littlelink.io) (static HTML, CSS, and SVG icons) and deployed via **Cloudflare Pages**.
+Built with [LittleLink](https://littlelink.io) (static HTML, CSS, and SVG icons) and deployed via **Cloudflare Workers Builds**.
 
 ## Note
 
