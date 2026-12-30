@@ -1,16 +1,9 @@
-# histvnrco.github.io
+# hi.stvnr.co
 
-This repository contains the public bio landing page for Steven A. Rodríguez.
+Public "link in bio" landing page for **Steven A. Rodríguez** — [hi.stvnr.co](https://hi.stvnr.co).
 
-The landing page is a simple, "link in bio" landing page that serves as a central hub for connecting with Steven across various platforms.
+Built with [LittleLink](https://littlelink.io) (static HTML, CSS, and SVG icons) and deployed via **Cloudflare Pages**.
 
-## Contents
+## Note
 
-- `index.html`: The main HTML file for the website.
-- `css/`: Contains the stylesheets for the website, including a skeleton framework and custom styles.
-- `fonts/`: Holds the web fonts used on the site.
-- `images/`: Includes the profile picture and a large collection of SVG icons for different social media and contact platforms.
-- `js/`: Contains JavaScript files, likely for interactive features.
-- `assets/`: Contains a VCF file.
-
-This project is a straightforward example of a personal landing page, built with HTML, CSS, and JavaScript, and hosted on GitHub Pages.
+This repository contains the published static files served at `hi.stvnr.co` (managed from a separate local source workspace). Edit source files there rather than directly in this repo.

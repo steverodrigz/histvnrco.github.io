@@ -1,15 +1,1 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_1436_823)">
-<path d="M1.46433 19.6563L2.52275 21.4845C2.74268 21.8694 3.05883 22.1718 3.42997 22.3917L7.21003 15.8488H-0.350098C-0.350098 16.2749 -0.240132 16.701 -0.0202011 17.0859L1.46433 19.6563Z" fill="#0066DA"/>
-<path d="M11.6499 8.15111L7.86982 1.60815C7.49869 1.82809 7.18254 2.13049 6.96261 2.51537L-0.0202011 14.6116C-0.236087 14.9882 -0.34981 15.4146 -0.350098 15.8487H7.21003L11.6499 8.15111Z" fill="#00AC47"/>
-<path d="M19.8698 22.3917C20.241 22.1718 20.5571 21.8694 20.7771 21.4845L21.2169 20.7285L23.32 17.0859C23.5399 16.701 23.6499 16.2749 23.6499 15.8488H16.0892L17.698 19.0103L19.8698 22.3917Z" fill="#EA4335"/>
-<path d="M11.6498 8.15117L15.4299 1.60822C15.0587 1.38829 14.6326 1.27832 14.1928 1.27832H9.10686C8.667 1.27832 8.24088 1.40203 7.86975 1.60822L11.6498 8.15117Z" fill="#00832D"/>
-<path d="M16.0897 15.8488H7.21L3.42993 22.3917C3.80107 22.6116 4.22718 22.7216 4.66704 22.7216H18.6327C19.0725 22.7216 19.4986 22.5979 19.8698 22.3917L16.0897 15.8488Z" fill="#2684FC"/>
-<path d="M19.8286 8.56348L16.3372 2.51537C16.1173 2.13049 15.8011 1.82809 15.43 1.60815L11.6499 8.15111L16.0898 15.8487H23.6361C23.6361 15.4226 23.5262 14.9965 23.3062 14.6116L19.8286 8.56348Z" fill="#FFBA00"/>
-</g>
-<defs>
-<clipPath id="clip0_1436_823">
-<rect width="24" height="24" fill="white"/>
-</clipPath>
-</defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="741.37" fill="none" viewBox="0 0 800 741.37"><mask id="a" width="168" height="154" x="12" y="18" maskUnits="userSpaceOnUse"><path fill="#fff" d="M63.09 37c14.626-25.333 51.193-25.334 65.819 0l45.033 78c14.626 25.334-3.657 57.001-32.91 57.001H50.967c-29.253 0-47.536-31.667-32.91-57.001Z"/></mask><g mask="url(#a)" transform="translate(-62.147 -86.652)scale(4.81405)"><path fill="url(#b)" d="M206.905 172.02h-91.888l-19.015-32.934 45.944-79.578Z"/><path fill="url(#c)" d="M-14.919 172.006 50.04 59.494v.002L31.032 92.422h38.02L115 172.004l-129.918.001Z"/><path fill="url(#d)" d="M96.007-20.085 141.954 59.5l-19.011 32.928H31.048Z"/></g><defs><linearGradient id="b" x1="193.6" x2="103.09" y1="165.6" y2="111.21" gradientUnits="userSpaceOnUse"><stop offset=".09" stop-color="#ffe921"/><stop offset="1" stop-color="#fec700"/></linearGradient><linearGradient id="c" x1="114.4" x2="15.53" y1="181.61" y2="121.8" gradientUnits="userSpaceOnUse"><stop offset=".15" stop-color="#a9a8ff"/><stop offset=".33" stop-color="#6d97ff"/><stop offset=".48" stop-color="#3186ff"/></linearGradient><linearGradient id="d" x1="128.88" x2="28.7" y1="37.88" y2="84.64" gradientUnits="userSpaceOnUse"><stop offset=".55" stop-color="#0ebc5f"/><stop offset=".85" stop-color="#78c9ff"/></linearGradient></defs></svg>
